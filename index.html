@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Riddhi ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#ffb6c8,#f7d5e9,#ffc5d5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  color: #76213e;
+}
+
+.card {
+  width: 90%;
+  max-width: 430px;
+  background: rgba(255,255,255,.88);
+  border-radius: 25px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 35px #b94d7070;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  color: #d6336c;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+button {
+  border: none;
+  padding: 13px 22px;
+  border-radius: 30px;
+  margin: 10px 5px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.07);
+}
+
+.yes {
+  background: #e83e72;
+  color: white;
+}
+
+.no {
+  background: #555;
+  color: white;
+}
+
+.hidden {
+  display: none;
+}
+
+.door {
+  width: 180px;
+  height: 230px;
+  background: linear-gradient(90deg,#7b3829,#bd7956);
+  margin: 25px auto;
+  border: 8px solid #663522;
+  border-radius: 8px;
+  transform-origin: left;
+  transition: transform 2s ease;
+  position: relative;
+}
+
+.door::after {
+  content: "❤️";
+  position: absolute;
+  right: 15px;
+  top: 50%;
+}
+
+.open {
+  transform: perspective(600px) rotateY(-110deg);
+}
+
+.shayari {
+  font-size: 18px;
+  color: #b52659;
+  font-style: italic;
+  line-height: 2;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 5s linear infinite;
+  font-size: 25px;
+  z-index: 1;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div id="first">
+    <h1>Hey Riddhi ❤️</h1>
+    <h2>Ek vaat kahu?</h2>
+
+    <p>
+      Harshit tamari maafi mange chhe... 🥺
+      <br>
+      Shu tame ene maaf karsho?
+    </p>
+
+    <button class="yes" onclick="forgive()">
+      (A) Maaf kari do ne ❤️
+    </button>
+
+    <button class="no" onclick="notForgive()">
+      (B) Naa maaf nahi karu 😒
+    </button>
+  </div>
+
+  <div id="second" class="hidden">
+    <h1>Please Riddhi 🥺</h1>
+
+    <p>
+      Ek vakhat maaf kari do ne...
+      <br><br>
+      Paheli vakhat to bhul kari chhe.
+      <br>
+      Aagad thi hu aavu nahi karu, Promise ❤️
+    </p>
+
+    <button class="yes" onclick="forgive()">
+      Chalo, ek vakhat maaf karyu ❤️
+    </button>
+  </div>
+
+  <div id="third" class="hidden">
+    <h1>Thank You Riddhu! ❤️</h1>
+
+    <p>
+      Mara dil ni ek nani vaat sambhaljo...
+    </p>
+
+    <div class="door" id="door"></div>
+
+    <button class="yes" onclick="openDoor()">
+      Darvajo kholo ❤️
+    </button>
+  </div>
+
+  <div id="final" class="hidden">
+    <h1>My Dear Riddhi ❤️</h1>
+
+    <p>
+      Riddhi, hu tamari sathe nahto sambhato eevu nathi
+      bs khli tamaro awaj nahto samabdhato eetle me
+      undha-sidha jawab aapto hato.
+      Ena mate dil thi SORRY. 🥺
+
+      <br><br>
+
+      Aagal thi hu aavu nahi karu,
+      aa maru promise chhe.
+
+      <br><br>
+
+      Ane please, tane ek vinanti chhe...
+      <br>
+      Jyare hu phone par vaat karu tyare
+      mobile thodo kaan pase rakhjo,
+      jethi mane tamaro avaj barabar sambhlay.
+      ❤️
+    </p>
+
+    <hr>
+
+    <h2>Ek nani shayari tari mate 🌹</h2>
+
+    <div class="shayari">
+      Bhul thai gai hoy to dil thi maaf karje,<br>
+      Mara darek khota shabd ne bhuli jaaje.<br>
+      Tari hasi ma j mari khushi vase chhe,<br>
+      Riddhi, bas ek vaar fari prem thi bolavje. ❤️
+      <br><br>
+      Narajgi tari pan mane manjur chhe,<br>
+      Pan tari chupki mane manjur nathi.<br>
+      Tu sathe hoy to badhu sundar lage,<br>
+      Tara vina aa duniya pan puri nathi. 🥹
+    </div>
+
+    <h1>I AM REALLY SORRY ❤️</h1>
+    <p>From your Harshit 🫶</p>
+  </div>
+
+</div>
+
+<script>
+function forgive() {
+  document.getElementById("first").classList.add("hidden");
+  document.getElementById("second").classList.add("hidden");
+  document.getElementById("third").classList.remove("hidden");
+}
+
+function notForgive() {
+  document.getElementById("first").classList.add("hidden");
+  document.getElementById("second").classList.remove("hidden");
+}
+
+function openDoor() {
+  document.getElementById("door").classList.add("open");
+
+  setTimeout(() => {
+    document.getElementById("third").classList.add("hidden");
+    document.getElementById("final").classList.remove("hidden");
+  }, 1800);
+}
+
+setInterval(() => {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 5000);
+}, 500);
+</script>
+
+</body>
+</html>
